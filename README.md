@@ -52,3 +52,5 @@ Open http://localhost:8080.
 2. Add a FastAPI upload/extraction service for PDF, DOCX, and OCR where required.
 3. Add a provider adapter that reads the documented environment variables in `.env.example`; keep keys server-side.
 4. Add deterministic unit and browser tests for upload extraction, marks totals, source retrieval, timeout/rate-limit errors, and accessibility journeys.
+
+   Developed By PythosX
